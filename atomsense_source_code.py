@@ -2,9 +2,7 @@
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║          AtomSense — AI-Powered Smart Fan Energy Optimizer                 ║
 ║          AtomQuest Hackathon 2026 | Atomberg Technologies Pvt. Ltd.        ║
-║          Team: VoltVision                                                  ║
-║          GitHub: https://github.com/voltvision/atomsense-2026              ║
-║          Live Demo: https://atomsense.vercel.app                           ║
+║                             ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 
 ARCHITECTURE OVERVIEW:
